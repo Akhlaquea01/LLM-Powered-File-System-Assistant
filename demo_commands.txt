@@ -1,0 +1,14 @@
+DEMO COMMANDS
+// .venv\Scripts\activate
+dir resumes
+Get-Content fs_tools.py | Select-String "^def "
+python llm_file_assistant.py
+
+--- prompt ---
+List all the pdf files in the resumes folder
+Read all resumes in the resumes folder
+Find resumes mentioning Python experience
+Create a summary file for resume_john_doe.pdf
+Read resumes/nobody.pdf
+quit
+

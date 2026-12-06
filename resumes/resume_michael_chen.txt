@@ -1,0 +1,22 @@
+Michael Chen
+Java Developer | michael.chen@example.com | 555-0103 | Chicago, IL
+
+SUMMARY
+Java developer with 7 years of experience in enterprise banking software.
+Focused on reliable, well tested back end systems.
+
+EXPERIENCE
+Lead Java Developer - First Prairie Bank (2018 - Present)
+- Designed payment processing services using Spring Boot and Kafka
+- Led a team of 6 developers across two time zones
+- Wrote a few small Python scripts to automate log analysis
+
+Java Developer - TechBridge (2016 - 2018)
+- Built SOAP and REST services for insurance clients
+- Migrated an Oracle database to PostgreSQL
+
+SKILLS
+Java, Spring Boot, Kafka, Oracle, PostgreSQL, Maven, Jenkins, JUnit
+
+EDUCATION
+B.S. Software Engineering - University of Illinois (2016)

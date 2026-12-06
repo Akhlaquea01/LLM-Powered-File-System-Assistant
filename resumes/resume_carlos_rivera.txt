@@ -1,0 +1,22 @@
+Carlos Rivera
+DevOps Engineer | carlos.rivera@example.com | 555-0105 | Miami, FL
+
+SUMMARY
+DevOps engineer with 6 years of experience in cloud infrastructure and
+CI/CD. Writes Python and Bash tools to remove manual work.
+
+EXPERIENCE
+DevOps Engineer - SunCoast Logistics (2020 - Present)
+- Moved 30 services to Kubernetes on AWS (EKS)
+- Wrote Python automation scripts for deployments and backups
+- Set up monitoring with Prometheus and Grafana
+
+Systems Administrator - Gulf Networks (2017 - 2020)
+- Managed 200 Linux servers
+- Introduced Terraform for infrastructure as code
+
+SKILLS
+AWS, Kubernetes, Docker, Terraform, Jenkins, Python, Bash, Linux
+
+EDUCATION
+B.S. Information Technology - Florida International University (2017)

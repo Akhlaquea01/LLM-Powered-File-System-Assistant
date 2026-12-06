@@ -1,0 +1,22 @@
+John Doe
+Backend Developer | john.doe@example.com | 555-0101 | Austin, TX
+
+SUMMARY
+- Backend developer with 5 years of experience building REST APIs in Python.
+- Comfortable with Django, Flask, and PostgreSQL.
+
+EXPERIENCE
+- Senior Backend Developer at CloudNest Inc. (2021 - Present)
+  - Built and maintained 12 microservices in Python (Flask, FastAPI).
+  - Cut average API response time by 40% by adding Redis caching.
+  - Mentored 3 junior developers and ran weekly code reviews.
+
+- Software Developer at BrightApps (2019 - 2021)
+  - Developed a Django web app used by 20,000 customers.
+  - Wrote unit tests with pytest and raised coverage from 45% to 85%.
+
+SKILLS
+- Python, Django, Flask, FastAPI, PostgreSQL, Redis, Docker, Git, AWS.
+
+EDUCATION
+- B.S. Computer Science - University of Texas at Austin (2019)

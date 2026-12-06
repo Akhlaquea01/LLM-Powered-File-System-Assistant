@@ -1,0 +1,22 @@
+Aisha Khan
+Machine Learning Engineer | aisha.khan@example.com | 555-0107 | San Francisco, CA
+
+SUMMARY
+Machine learning engineer with 5 years of experience taking models from
+research to production. Daily Python user (PyTorch, TensorFlow).
+
+EXPERIENCE
+ML Engineer - VisionLoop (2021 - Present)
+- Trained image classification models in PyTorch with 94% accuracy
+- Deployed models as Python APIs with FastAPI and Docker
+- Built an MLOps pipeline with MLflow and Airflow
+
+Research Assistant - Stanford University (2019 - 2021)
+- Published 2 papers on natural language processing
+- Wrote Python code for data cleaning and experiment tracking
+
+SKILLS
+Python, PyTorch, TensorFlow, FastAPI, Docker, MLflow, Airflow, SQL
+
+EDUCATION
+M.S. Computer Science - Stanford University (2021)

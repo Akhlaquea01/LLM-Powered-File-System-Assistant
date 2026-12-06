@@ -1,0 +1,22 @@
+David Kim
+QA Automation Engineer | david.kim@example.com | 555-0108 | Portland, OR
+
+SUMMARY
+QA engineer with 4 years of experience in test automation. Likes finding
+bugs before the customers do.
+
+EXPERIENCE
+QA Automation Engineer - Fieldstone Software (2022 - Present)
+- Built a Selenium test framework in Python with pytest
+- Added tests to the CI pipeline, catching 60 bugs before release
+- Performed API testing with Postman
+
+QA Tester - AppNest (2020 - 2022)
+- Wrote and ran manual test cases for mobile apps
+- Reported bugs in Jira with clear steps to reproduce
+
+SKILLS
+Python, pytest, Selenium, Postman, Jira, Git, SQL
+
+EDUCATION
+B.S. Computer Science - Oregon State University (2020)
